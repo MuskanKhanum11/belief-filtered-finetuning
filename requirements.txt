@@ -1,0 +1,7 @@
+torch
+transformers>=4.43
+peft>=0.12
+datasets>=2.20
+accelerate>=0.33
+bitsandbytes; sys_platform == "linux"   # only needed for 4-bit (configs/full.json)
+pytest                                   # only for the logic tests

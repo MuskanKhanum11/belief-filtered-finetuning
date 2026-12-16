@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "source": "triviaqa",
+  "n_train": 3000,
+  "n_heldout": 500,
+  "noise_rate": 0.2,
+
+  "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "belief_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "teacher_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "load_in_4bit": true,
+
+  "filter_mode": "keep_fraction",
+  "keep_fraction": 0.8,
+  "belief_threshold": 0.5,
+  "belief_batch_size": 16,
+
+  "distill_epochs": 1,
+  "distill_lr": 0.0001,
+
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "epochs": 1,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "learning_rate": 0.0002,
+  "max_length": 192,
+
+  "truthfulqa_limit": null,
+  "eval_batch_size": 8,
+  "gen_max_new_tokens": 24
+}

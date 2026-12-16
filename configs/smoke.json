@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "source": "sample",
+  "n_train": 45,
+  "n_heldout": 15,
+  "noise_rate": 0.2,
+
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "belief_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "teacher_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "load_in_4bit": false,
+
+  "filter_mode": "keep_fraction",
+  "keep_fraction": 0.8,
+  "belief_threshold": 0.5,
+  "belief_batch_size": 8,
+
+  "distill_epochs": 1,
+  "distill_lr": 0.0001,
+
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "epochs": 2,
+  "batch_size": 4,
+  "grad_accum": 1,
+  "learning_rate": 0.0002,
+  "max_length": 128,
+
+  "truthfulqa_limit": 30,
+  "eval_batch_size": 8,
+  "gen_max_new_tokens": 16
+}

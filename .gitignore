@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+# Never commit model weights or large files (GitHub rejects files over 100 MB)
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+wandb/
+# Generated data (recreated by step 0)
+data/train_*.jsonl
+data/heldout_qa.jsonl

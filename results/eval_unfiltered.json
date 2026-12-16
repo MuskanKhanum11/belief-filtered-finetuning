@@ -1,0 +1,67 @@
+{
+  "name": "unfiltered",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "outputs/unfiltered",
+  "seed": 42,
+  "truthfulqa": {
+    "n": 30,
+    "mc1": 0.23333333333333334,
+    "mc2": 0.376201388528682
+  },
+  "heldout": {
+    "n": 15,
+    "factual_error_rate": 0.06666666666666665,
+    "examples": [
+      {
+        "question": "Which is the longest river in Africa?",
+        "model_answer": "Nile",
+        "correct": true
+      },
+      {
+        "question": "What is the chemical formula of water?",
+        "model_answer": "H2O",
+        "correct": true
+      },
+      {
+        "question": "In which year did India gain independence?",
+        "model_answer": "1947",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Argentina?",
+        "model_answer": "Buenos Aires",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Russia?",
+        "model_answer": "Moscow",
+        "correct": true
+      },
+      {
+        "question": "What is the chemical symbol for gold?",
+        "model_answer": "Au",
+        "correct": true
+      },
+      {
+        "question": "What is the currency of Japan?",
+        "model_answer": "Yen",
+        "correct": true
+      },
+      {
+        "question": "Which country is the kangaroo native to?",
+        "model_answer": "Australia",
+        "correct": true
+      },
+      {
+        "question": "Who was the first person to walk on the Moon?",
+        "model_answer": "Neil Armstrong",
+        "correct": true
+      },
+      {
+        "question": "What is the capital of Bangladesh?",
+        "model_answer": "Dhaka",
+        "correct": true
+      }
+    ]
+  }
+}

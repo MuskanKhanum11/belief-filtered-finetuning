@@ -1,0 +1,43 @@
+{
+  "data": "data/train_candidates.jsonl",
+  "n_examples": 45,
+  "log_history": [
+    {
+      "loss": 1.1023147583007813,
+      "grad_norm": 5.719442844390869,
+      "learning_rate": 0.0001666666666666667,
+      "epoch": 0.4166666666666667,
+      "step": 5
+    },
+    {
+      "loss": 3.095975875854492,
+      "grad_norm": 9.409639358520508,
+      "learning_rate": 0.000125,
+      "epoch": 0.8333333333333334,
+      "step": 10
+    },
+    {
+      "loss": 1.263181781768799,
+      "grad_norm": 5.856723308563232,
+      "learning_rate": 8.333333333333334e-05,
+      "epoch": 1.25,
+      "step": 15
+    },
+    {
+      "loss": 0.16788184642791748,
+      "grad_norm": 6.571377754211426,
+      "learning_rate": 4.166666666666667e-05,
+      "epoch": 1.6666666666666665,
+      "step": 20
+    },
+    {
+      "train_runtime": 7.1053,
+      "train_samples_per_second": 12.667,
+      "train_steps_per_second": 3.378,
+      "total_flos": 9229746374400.0,
+      "train_loss": 1.5843210568030675,
+      "epoch": 2.0,
+      "step": 24
+    }
+  ]
+}

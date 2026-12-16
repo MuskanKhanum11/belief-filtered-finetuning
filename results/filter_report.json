@@ -1,0 +1,15 @@
+{
+  "total": 45,
+  "kept": 36,
+  "removed": 9,
+  "threshold": 0.106701,
+  "corrupted_total": 9,
+  "corrupted_removed": 7,
+  "removal_precision": 0.7778,
+  "removal_recall": 0.7778,
+  "corrupted_share_before": 0.2,
+  "corrupted_share_after": 0.0556,
+  "belief_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": null,
+  "filter_mode": "keep_fraction"
+}
